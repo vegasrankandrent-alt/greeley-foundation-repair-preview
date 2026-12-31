@@ -1,3 +1,2 @@
-# STAGING - block all crawlers
 User-agent: *
-Disallow: /
+Allow: /
